@@ -1,0 +1,83 @@
+:root {
+    /* Paleta de cores ATUALIZADA para os tons de roxo do Figma */
+    --bg: #20072E;
+    /* Roxo bem escuro do fundo da página */
+    --panel: #3A2B4C;
+    /* Roxo escuro do container principal */
+    --surface: #2C203B;
+    /* Roxo do card de comentário */
+    --accent: #7c5cff;
+    /* Roxo mais claro (botão/links) */
+    --text: #e6eef6;
+    /* Cor principal do texto (branco-azulado) */
+    --muted: #9aa4b2;
+    /* Cor de texto secundário (cinza-azulado) */
+}
+
+* {
+    box-sizing: border-box;
+    font-family: Inter, system-ui, Segoe UI, Roboto, "Helvetica Neue", Arial;
+}
+
+html,
+body,
+#root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    color: var(--text);
+    /* Usa a cor de texto principal */
+    background-color: var(--bg);
+    /* Usa o fundo roxo escuro */
+}
+
+/* * SEÇÃO 1: TELA DE LOGIN 
+ * (Nenhuma mudança aqui)
+ */
+
+.cadastro-container {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background-image: url("/Fundo-filmes.png");
+    background-color: #20072E;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.cadastro-logo {
+    width: 130px;
+    height: auto;
+    margin-bottom: 24px;
+    align-items: center;
+}
+
+.cadastro-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.cadastro-button {
+    width: 120px;
+    height: 40px;
+    margin-top: 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: #854E6B;
+    /* deixe só isso */
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.cadastro-button:hover {
+    background-color: #522b5b;
+    /* mude também para background-color */
+}
